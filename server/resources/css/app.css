@@ -261,3 +261,8 @@ body {
 .post-content ul {
     list-style-type: disc;
 }
+
+.badge-info {
+    color: white;
+    background: #0073aa;
+}

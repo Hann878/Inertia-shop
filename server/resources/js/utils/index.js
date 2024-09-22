@@ -31,3 +31,18 @@ export const formatThousand = (value) => {
 export const withCurrency = (value) => {
     return `Rp ${value}`;
 };
+
+export const openMediaLibraryModal = (id = null) => {
+    document?.getElementById(id || "media-library-opener")?.click();
+};
+
+export const parseDateFromUnix = (unix) => {
+    return new Date(unix * 1000).toLocaleDateString("id-ID", {
+        day: "numeric",
+        month: "2-digit",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+    });
+};

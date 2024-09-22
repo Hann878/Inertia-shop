@@ -1,4 +1,4 @@
-import { getQueryParam } from "@/utils";
+import { getAllQueryParams, getQueryParam } from "@/utils";
 import { Link } from "@inertiajs/react";
 import React, { useState } from "react";
 import { BiSortAlt2 } from "react-icons/bi";
@@ -139,9 +139,20 @@ export default function DataTable({
             <div className="flex justify-end">
                 <div className="join join-primary">
                     {pagination?.links.map((link, index) => {
+                        const sortField = getQueryParam("sortField");
+                        const sortDirection = getQueryParam("sortDirection");
+
+                        let url = link.url;
+                        if (sortField) {
+                            url += `&sortField=${sortField}`;
+                        }
+                        if (sortDirection) {
+                            url += `&sortDirection=${sortDirection}`;
+                        }
+
                         return (
                             <Link
-                                href={link.url}
+                                href={url}
                                 key={`pagination-link-${index}`}
                                 className={`join-item btn btn-sm ${
                                     link.active ? "btn-active" : ""

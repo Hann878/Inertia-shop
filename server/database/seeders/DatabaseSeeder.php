@@ -16,6 +16,7 @@ class DatabaseSeeder extends Seeder
     {
         // User::factory(10)->create();
         $superAdmin = Role::create(['name' => 'super_admin', 'display_name' => "Super Admin"]);
+
         $user = User::create([
             'name' => 'Super Admin',
             'email' => 'super_admin@inertiashop.dev',

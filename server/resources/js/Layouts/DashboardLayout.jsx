@@ -8,10 +8,12 @@ import {
 import { BsCardImage } from "react-icons/bs";
 import { useEffect } from "react";
 import { toast } from "sonner";
+import { TbReportMoney } from "react-icons/tb";
 
 export default function DashboardLayout({ children }) {
     const { flash } = usePage().props;
 
+    console.log(flash);
     useEffect(() => {
         if (flash.success) {
             toast.success(flash.success);
@@ -97,6 +99,11 @@ export default function DashboardLayout({ children }) {
                         icon={<BsCardImage />}
                         link="/dashboard/media"
                         title="Media"
+                    />
+                    <MenuLink
+                        icon={<TbReportMoney />}
+                        link="/dashboard/orders"
+                        title="Orders"
                     />
                     <MenuLink
                         icon={<HiOutlineUsers />}

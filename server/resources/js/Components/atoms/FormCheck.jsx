@@ -27,7 +27,7 @@ export default function FormCheck({
                                 onBlur={onBlur}
                                 type="checkbox"
                                 value={option.value}
-                                checked={value.includes(option.value)}
+                                checked={value?.includes(option.value)}
                                 className="checkbox checkbox-primary checkbox-sm"
                             />
                             <span className="label-text">{option.label}</span>

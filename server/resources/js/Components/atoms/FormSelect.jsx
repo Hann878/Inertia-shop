@@ -5,6 +5,7 @@ export default function FormSelect({
     onBlur,
     error,
     options,
+    size = "",
 }) {
     return (
         <div>
@@ -16,7 +17,9 @@ export default function FormSelect({
                     value={value}
                     onBlur={onBlur}
                     onChange={onChange}
-                    className="select select-bordered text-base"
+                    className={`select select-bordered text-base ${
+                        size === "small" ? "p-1 h-[1em]" : ""
+                    }`}
                 >
                     {options.map((option) => (
                         <option key={option.value} value={option.value}>
