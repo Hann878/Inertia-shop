@@ -80,10 +80,10 @@ CREATE TABLE `categories` (
 --
 
 INSERT INTO `categories` (`id`, `title`, `slug`, `media_url`, `created_at`, `updated_at`) VALUES
-(4, 'New Arrivals', 'new-arrivals', 'http://localhost:8000/storage/uploads/user-1/cat-1-1726889993.png', '2024-09-21 03:40:16', '2024-09-21 03:40:16'),
-(5, 'Men', 'men', 'http://localhost:8000/storage/uploads/user-1/cat-2-1726889997.png', '2024-09-21 03:40:25', '2024-09-21 03:40:25'),
-(6, 'Women', 'women', 'http://localhost:8000/storage/uploads/user-1/cat-3-1726890001.png', '2024-09-21 03:40:32', '2024-09-21 03:40:32'),
-(7, 'Kids', 'kids', 'http://localhost:8000/storage/uploads/user-1/cat-4-1726890006.png', '2024-09-21 03:40:41', '2024-09-21 03:40:41');
+(4, 'New Arrivals', 'new-arrivals', 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/cat-1-1726889993.png', '2024-09-21 03:40:16', '2024-09-21 03:40:16'),
+(5, 'Men', 'men', 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/cat-2-1726889997.png', '2024-09-21 03:40:25', '2024-09-21 03:40:25'),
+(6, 'Women', 'women', 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/cat-3-1726890001.png', '2024-09-21 03:40:32', '2024-09-21 03:40:32'),
+(7, 'Kids', 'kids', 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/cat-4-1726890006.png', '2024-09-21 03:40:41', '2024-09-21 03:40:41');
 
 -- --------------------------------------------------------
 
@@ -715,22 +715,22 @@ CREATE TABLE `media` (
 --
 
 INSERT INTO `media` (`id`, `user_id`, `filename`, `filepath`, `role`, `type`, `url`, `ext`, `created_at`, `updated_at`) VALUES
-(4, 1, 'rectangle-3-1724216243.png', 'uploads/user-1/rectangle-3-1724216243.png', 'admin', 'image', 'http://localhost:8000/storage/uploads/user-1/rectangle-3-1724216243.png', 'png', '2024-08-21 04:57:23', '2024-08-21 04:57:23'),
-(5, 1, '1-on-1716260974-1724221778.png', 'uploads/user-1/1-on-1716260974-1724221778.png', 'admin', 'image', 'http://localhost:8000/storage/uploads/user-1/1-on-1716260974-1724221778.png', 'png', '2024-08-21 06:29:38', '2024-08-21 06:29:38'),
-(6, 1, 'mobile-app-store-badge-1724222296.png', 'uploads/user-1/mobile-app-store-badge-1724222296.png', 'admin', 'image', 'http://localhost:8000/storage/uploads/user-1/mobile-app-store-badge-1724222296.png', 'png', '2024-08-21 06:38:16', '2024-08-21 06:38:16'),
-(7, 1, 'butterscoth-iced-1724222562.jpg', 'uploads/user-1/butterscoth-iced-1724222562.jpg', 'admin', 'image', 'http://localhost:8000/storage/uploads/user-1/butterscoth-iced-1724222562.jpg', 'jpg', '2024-08-21 06:42:42', '2024-08-21 06:42:42'),
-(8, 1, 'cat-1-1726889993.png', 'uploads/user-1/cat-1-1726889993.png', 'admin', 'image', 'http://localhost:8000/storage/uploads/user-1/cat-1-1726889993.png', 'png', '2024-09-21 03:39:53', '2024-09-21 03:39:53'),
-(9, 1, 'cat-2-1726889997.png', 'uploads/user-1/cat-2-1726889997.png', 'admin', 'image', 'http://localhost:8000/storage/uploads/user-1/cat-2-1726889997.png', 'png', '2024-09-21 03:39:57', '2024-09-21 03:39:57'),
-(10, 1, 'cat-3-1726890001.png', 'uploads/user-1/cat-3-1726890001.png', 'admin', 'image', 'http://localhost:8000/storage/uploads/user-1/cat-3-1726890001.png', 'png', '2024-09-21 03:40:01', '2024-09-21 03:40:01'),
-(11, 1, 'cat-4-1726890006.png', 'uploads/user-1/cat-4-1726890006.png', 'admin', 'image', 'http://localhost:8000/storage/uploads/user-1/cat-4-1726890006.png', 'png', '2024-09-21 03:40:06', '2024-09-21 03:40:06'),
-(12, 1, 'product-1-1726890285.png', 'uploads/user-1/product-1-1726890285.png', 'admin', 'image', 'http://localhost:8000/storage/uploads/user-1/product-1-1726890285.png', 'png', '2024-09-21 03:44:45', '2024-09-21 03:44:45'),
-(13, 1, 'product-2-1726890289.png', 'uploads/user-1/product-2-1726890289.png', 'admin', 'image', 'http://localhost:8000/storage/uploads/user-1/product-2-1726890289.png', 'png', '2024-09-21 03:44:49', '2024-09-21 03:44:49'),
-(14, 1, 'product-3-1726890293.png', 'uploads/user-1/product-3-1726890293.png', 'admin', 'image', 'http://localhost:8000/storage/uploads/user-1/product-3-1726890293.png', 'png', '2024-09-21 03:44:53', '2024-09-21 03:44:53'),
-(15, 1, 'product-4-1726890299.png', 'uploads/user-1/product-4-1726890299.png', 'admin', 'image', 'http://localhost:8000/storage/uploads/user-1/product-4-1726890299.png', 'png', '2024-09-21 03:44:59', '2024-09-21 03:44:59'),
-(16, 1, 'product-5-1726890303.png', 'uploads/user-1/product-5-1726890303.png', 'admin', 'image', 'http://localhost:8000/storage/uploads/user-1/product-5-1726890303.png', 'png', '2024-09-21 03:45:03', '2024-09-21 03:45:03'),
-(17, 1, 'product-6-1726890307.png', 'uploads/user-1/product-6-1726890307.png', 'admin', 'image', 'http://localhost:8000/storage/uploads/user-1/product-6-1726890307.png', 'png', '2024-09-21 03:45:07', '2024-09-21 03:45:07'),
-(18, 1, 'image1-1726890353.png', 'uploads/user-1/image1-1726890353.png', 'admin', 'image', 'http://localhost:8000/storage/uploads/user-1/image1-1726890353.png', 'png', '2024-09-21 03:45:53', '2024-09-21 03:45:53'),
-(19, 1, 'image3-1726890356.png', 'uploads/user-1/image3-1726890356.png', 'admin', 'image', 'http://localhost:8000/storage/uploads/user-1/image3-1726890356.png', 'png', '2024-09-21 03:45:56', '2024-09-21 03:45:56');
+(4, 1, 'rectangle-3-1724216243.png', 'uploads/user-1/rectangle-3-1724216243.png', 'admin', 'image', 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/rectangle-3-1724216243.png', 'png', '2024-08-21 04:57:23', '2024-08-21 04:57:23'),
+(5, 1, '1-on-1716260974-1724221778.png', 'uploads/user-1/1-on-1716260974-1724221778.png', 'admin', 'image', 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/1-on-1716260974-1724221778.png', 'png', '2024-08-21 06:29:38', '2024-08-21 06:29:38'),
+(6, 1, 'mobile-app-store-badge-1724222296.png', 'uploads/user-1/mobile-app-store-badge-1724222296.png', 'admin', 'image', 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/mobile-app-store-badge-1724222296.png', 'png', '2024-08-21 06:38:16', '2024-08-21 06:38:16'),
+(7, 1, 'butterscoth-iced-1724222562.jpg', 'uploads/user-1/butterscoth-iced-1724222562.jpg', 'admin', 'image', 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/butterscoth-iced-1724222562.jpg', 'jpg', '2024-08-21 06:42:42', '2024-08-21 06:42:42'),
+(8, 1, 'cat-1-1726889993.png', 'uploads/user-1/cat-1-1726889993.png', 'admin', 'image', 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/cat-1-1726889993.png', 'png', '2024-09-21 03:39:53', '2024-09-21 03:39:53'),
+(9, 1, 'cat-2-1726889997.png', 'uploads/user-1/cat-2-1726889997.png', 'admin', 'image', 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/cat-2-1726889997.png', 'png', '2024-09-21 03:39:57', '2024-09-21 03:39:57'),
+(10, 1, 'cat-3-1726890001.png', 'uploads/user-1/cat-3-1726890001.png', 'admin', 'image', 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/cat-3-1726890001.png', 'png', '2024-09-21 03:40:01', '2024-09-21 03:40:01'),
+(11, 1, 'cat-4-1726890006.png', 'uploads/user-1/cat-4-1726890006.png', 'admin', 'image', 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/cat-4-1726890006.png', 'png', '2024-09-21 03:40:06', '2024-09-21 03:40:06'),
+(12, 1, 'product-1-1726890285.png', 'uploads/user-1/product-1-1726890285.png', 'admin', 'image', 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/product-1-1726890285.png', 'png', '2024-09-21 03:44:45', '2024-09-21 03:44:45'),
+(13, 1, 'product-2-1726890289.png', 'uploads/user-1/product-2-1726890289.png', 'admin', 'image', 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/product-2-1726890289.png', 'png', '2024-09-21 03:44:49', '2024-09-21 03:44:49'),
+(14, 1, 'product-3-1726890293.png', 'uploads/user-1/product-3-1726890293.png', 'admin', 'image', 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/product-3-1726890293.png', 'png', '2024-09-21 03:44:53', '2024-09-21 03:44:53'),
+(15, 1, 'product-4-1726890299.png', 'uploads/user-1/product-4-1726890299.png', 'admin', 'image', 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/product-4-1726890299.png', 'png', '2024-09-21 03:44:59', '2024-09-21 03:44:59'),
+(16, 1, 'product-5-1726890303.png', 'uploads/user-1/product-5-1726890303.png', 'admin', 'image', 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/product-5-1726890303.png', 'png', '2024-09-21 03:45:03', '2024-09-21 03:45:03'),
+(17, 1, 'product-6-1726890307.png', 'uploads/user-1/product-6-1726890307.png', 'admin', 'image', 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/product-6-1726890307.png', 'png', '2024-09-21 03:45:07', '2024-09-21 03:45:07'),
+(18, 1, 'image1-1726890353.png', 'uploads/user-1/image1-1726890353.png', 'admin', 'image', 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/image1-1726890353.png', 'png', '2024-09-21 03:45:53', '2024-09-21 03:45:53'),
+(19, 1, 'image3-1726890356.png', 'uploads/user-1/image3-1726890356.png', 'admin', 'image', 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/image3-1726890356.png', 'png', '2024-09-21 03:45:56', '2024-09-21 03:45:56');
 
 -- --------------------------------------------------------
 
@@ -863,14 +863,14 @@ CREATE TABLE `order_items` (
 
 INSERT INTO `order_items` (`id`, `order_id`, `product_title`, `product_price`, `product_thumbnail`, `qty`, `subtotal`, `created_at`, `updated_at`, `product_id`) VALUES
 (10, 15, 'Testing 2', 1800, '', 3, 5400, '2024-09-18 01:12:03', '2024-09-18 01:12:03', 3),
-(11, 16, 'Lightweight Bomber Jacket', 399000, 'http://localhost:8000/storage/uploads/user-1/product-6-1726890307.png', 6, 2394000, '2024-09-23 03:12:28', '2024-09-23 03:12:28', 8),
-(12, 16, 'Premium Cotton Shirt', 299000, 'http://localhost:8000/storage/uploads/user-1/product-3-1726890293.png', 3, 897000, '2024-09-23 03:12:28', '2024-09-23 03:12:28', 7),
-(13, 17, 'Lightweight Bomber Jacket', 399000, 'http://localhost:8000/storage/uploads/user-1/product-6-1726890307.png', 6, 2394000, '2024-09-23 03:13:48', '2024-09-23 03:13:48', 8),
-(14, 17, 'Premium Cotton Shirt', 299000, 'http://localhost:8000/storage/uploads/user-1/product-3-1726890293.png', 3, 897000, '2024-09-23 03:13:48', '2024-09-23 03:13:48', 7),
-(15, 18, 'Lightweight Bomber Jacket', 399000, 'http://localhost:8000/storage/uploads/user-1/product-6-1726890307.png', 6, 2394000, '2024-09-23 03:15:23', '2024-09-23 03:15:23', 8),
-(16, 18, 'Premium Cotton Shirt', 299000, 'http://localhost:8000/storage/uploads/user-1/product-3-1726890293.png', 3, 897000, '2024-09-23 03:15:23', '2024-09-23 03:15:23', 7),
-(17, 19, 'Lightweight Bomber Jacket', 399000, 'http://localhost:8000/storage/uploads/user-1/product-6-1726890307.png', 6, 2394000, '2024-09-25 02:21:46', '2024-09-25 02:21:46', 8),
-(18, 19, 'Premium Cotton Shirt', 299000, 'http://localhost:8000/storage/uploads/user-1/product-3-1726890293.png', 3, 897000, '2024-09-25 02:21:46', '2024-09-25 02:21:46', 7);
+(11, 16, 'Lightweight Bomber Jacket', 399000, 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/product-6-1726890307.png', 6, 2394000, '2024-09-23 03:12:28', '2024-09-23 03:12:28', 8),
+(12, 16, 'Premium Cotton Shirt', 299000, 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/product-3-1726890293.png', 3, 897000, '2024-09-23 03:12:28', '2024-09-23 03:12:28', 7),
+(13, 17, 'Lightweight Bomber Jacket', 399000, 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/product-6-1726890307.png', 6, 2394000, '2024-09-23 03:13:48', '2024-09-23 03:13:48', 8),
+(14, 17, 'Premium Cotton Shirt', 299000, 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/product-3-1726890293.png', 3, 897000, '2024-09-23 03:13:48', '2024-09-23 03:13:48', 7),
+(15, 18, 'Lightweight Bomber Jacket', 399000, 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/product-6-1726890307.png', 6, 2394000, '2024-09-23 03:15:23', '2024-09-23 03:15:23', 8),
+(16, 18, 'Premium Cotton Shirt', 299000, 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/product-3-1726890293.png', 3, 897000, '2024-09-23 03:15:23', '2024-09-23 03:15:23', 7),
+(17, 19, 'Lightweight Bomber Jacket', 399000, 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/product-6-1726890307.png', 6, 2394000, '2024-09-25 02:21:46', '2024-09-25 02:21:46', 8),
+(18, 19, 'Premium Cotton Shirt', 299000, 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/product-3-1726890293.png', 3, 897000, '2024-09-25 02:21:46', '2024-09-25 02:21:46', 7);
 
 -- --------------------------------------------------------
 
@@ -1160,7 +1160,7 @@ CREATE TABLE `user_details` (
 --
 
 INSERT INTO `user_details` (`id`, `user_id`, `profile_picture`, `billing_name`, `billing_phone`, `billing_email`, `billing_address`, `billing_province_id`, `billing_city_id`, `billing_subdistrict_id`, `billing_province_name`, `billing_city_name`, `billing_subdistrict_name`, `created_at`, `updated_at`) VALUES
-(2, 1, 'http://localhost:8000/storage/uploads/user-1/butterscoth-iced-1724222562.jpg', 'John Test Update asdasd', '082442331321', 'john@email.dev', 'test', 13, 143, NULL, 'Kalimantan Selatan', 'Kabupaten Hulu Sungai Selatan', 'Test', '2024-09-04 04:19:54', '2024-09-12 04:11:34'),
+(2, 1, 'https://api-stg-inertia-shop.freelancewebdevmastery.my.id/storage/uploads/user-1/butterscoth-iced-1724222562.jpg', 'John Test Update asdasd', '082442331321', 'john@email.dev', 'test', 13, 143, NULL, 'Kalimantan Selatan', 'Kabupaten Hulu Sungai Selatan', 'Test', '2024-09-04 04:19:54', '2024-09-12 04:11:34'),
 (4, 12, NULL, 'Testing Editing', '0882312321324', 'testing@inertia.dev', NULL, NULL, NULL, NULL, NULL, NULL, NULL, '2024-09-23 00:43:56', '2024-09-23 02:14:46');
 
 -- --------------------------------------------------------
