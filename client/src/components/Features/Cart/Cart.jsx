@@ -40,6 +40,9 @@ export default function Cart() {
             <Link
               disabled={cart?.length === 0}
               to="/checkout"
+              onClick={() => {
+                setToggleCart(false);
+              }}
               className="btn btn-primary btn-block"
             >
               Proceed to Checkout

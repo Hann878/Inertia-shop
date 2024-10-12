@@ -24,3 +24,12 @@ export const ORDER_STATUS_MAPPER = {
     className: "badge-cancelled",
   },
 };
+
+export const ORDER_STATUS_OPTIONS = Object.keys(ORDER_STATUS_MAPPER).map(
+  (key) => {
+    return {
+      value: key,
+      label: ORDER_STATUS_MAPPER[key].label,
+    };
+  }
+);

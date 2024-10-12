@@ -1,28 +1,51 @@
 import { IconEdit, IconX } from "@tabler/icons-react";
 import React from "react";
+import { Link } from "react-router-dom";
 
-export default function ShippingAddressCard({ hasActionBtn }) {
+export default function ShippingAddressCard({
+  userAddress,
+  hasActionBtn,
+  handleDelete,
+  selectedUserAddress,
+  handleSelectAddress,
+}) {
   return (
     <div className="bg-base-300 rounded-lg p-6">
-      <label htmlFor="" className="flex items-start gap-4">
+      <label htmlFor={userAddress?.id} className="flex items-start gap-4">
         {hasActionBtn === false && (
-          <input type="radio" name="radio-1" className="radio" />
+          <input
+            type="radio"
+            name="radio-1"
+            id={userAddress?.id}
+            className="radio"
+            onChange={handleSelectAddress}
+            value={userAddress?.id}
+          />
         )}
         <div className="flex items-center justify-between w-full">
           <div className="space-y-2">
-            <p>Egi Ghaniyyu</p>
+            <p>{userAddress?.title}</p>
             <p>
-              Jl. Golf no. 69, Kec. Lowokwaru, Kota Malang, Jawa Timur,
-              Indonesia (65143)
+              {userAddress?.shipping_address}
+              <br />
+              {userAddress?.shipping_subdistrict_name}{" "}
+              {userAddress?.shipping_city_name}{" "}
+              {userAddress?.shipping_province_name}
             </p>
-            <p>082334638693</p>
+            <p>{userAddress?.shipping_phone}</p>
           </div>
           {hasActionBtn && (
             <div className="flex items-center gap-2">
-              <button className="btn btn-sm btn-ghost">
+              <Link
+                to={`/my-account/addresses/${userAddress?.id}/edit`}
+                className="btn btn-sm btn-ghost"
+              >
                 <IconEdit stroke={1} />
-              </button>
-              <button className="btn btn-sm btn-ghost">
+              </Link>
+              <button
+                onClick={() => handleDelete(userAddress?.id)}
+                className="btn btn-sm btn-ghost"
+              >
                 <IconX stroke={1} />
               </button>
             </div>

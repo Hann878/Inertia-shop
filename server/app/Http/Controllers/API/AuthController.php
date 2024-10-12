@@ -58,6 +58,8 @@ class AuthController extends Controller
             $user = User::create($request->only('name', 'email', 'password'));
             $token = $user->createToken('auth_token')->plainTextToken;
 
+            $user->detail()->create();
+
             $user->assignRole('customer');
 
             return $this->sendResponse([

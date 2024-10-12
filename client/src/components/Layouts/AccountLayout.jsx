@@ -4,12 +4,19 @@ import Footer from "components/UI/Footer";
 import Header from "components/UI/Header";
 import useAuthStore from "hooks/stores/useAuthStore";
 import { createPortal } from "react-dom";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 
 export default function AccountLayout({ children, hideFooter = false }) {
   const navigate = useNavigate();
 
   const { isLoggedIn, handleLogout } = useAuthStore();
+  const location = useLocation();
+
+  const onPageActive = (path) => {
+    return path === location.pathname
+      ? true
+      : path === location.pathname.split("/")[2];
+  };
 
   return (
     <>
@@ -21,7 +28,12 @@ export default function AccountLayout({ children, hideFooter = false }) {
               <li>
                 <Link
                   to="/my-account/orders"
-                  className="px-4 py-3 rounded-xl flex items-center gap-2 transition-all bg-black text-white"
+                  className={[
+                    "px-4 py-3 rounded-xl flex items-center gap-2 transition-all",
+                    onPageActive("orders")
+                      ? "bg-black text-white"
+                      : "hover:bg-base-300",
+                  ].join(" ")}
                 >
                   <IconTruck />
                   <span className="font-medium">My Orders</span>
@@ -30,7 +42,12 @@ export default function AccountLayout({ children, hideFooter = false }) {
               <li>
                 <Link
                   to="/my-account/addresses"
-                  className="px-4 py-3 rounded-xl flex items-center gap-2 hover:bg-base-300 transition-all"
+                  className={[
+                    "px-4 py-3 rounded-xl flex items-center gap-2 transition-all",
+                    onPageActive("addresses")
+                      ? "bg-black text-white"
+                      : "hover:bg-base-300",
+                  ].join(" ")}
                 >
                   <IconMap2 />
                   <span className="font-medium">My Addresses</span>
@@ -39,7 +56,12 @@ export default function AccountLayout({ children, hideFooter = false }) {
               <li>
                 <Link
                   to="/my-account"
-                  className="px-4 py-3 rounded-xl flex items-center gap-2 hover:bg-base-300 transition-all"
+                  className={[
+                    "px-4 py-3 rounded-xl flex items-center gap-2 transition-all",
+                    onPageActive("/my-account")
+                      ? "bg-black text-white"
+                      : "hover:bg-base-300",
+                  ].join(" ")}
                 >
                   <IconUser />
                   <span className="font-medium">My Account</span>

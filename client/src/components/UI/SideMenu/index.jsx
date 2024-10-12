@@ -1,7 +1,10 @@
 import React from "react";
 import SideMenuItem from "./SideMenuItem";
+import { useLocation } from "react-router-dom";
 
 export default function SideMenu() {
+  const location = useLocation();
+
   return (
     <div
       className={[

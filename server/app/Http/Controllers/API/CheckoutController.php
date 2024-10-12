@@ -5,6 +5,7 @@ namespace App\Http\Controllers\API;
 use App\Http\Controllers\Controller;
 use App\Models\Cart;
 use App\Models\Order;
+use App\Models\User;
 use App\Models\UserShippingAddress;
 use App\Services\MidtransService;
 use App\Services\RajaongkirService;
@@ -35,6 +36,12 @@ class CheckoutController extends Controller
                 'shipping_method.cost' => 'required|numeric',
                 'shipping_method.etd' => 'required|string'
             ]);
+
+            $user = User::with('detail')->find(auth()->user()->id);
+
+            if (!$user->detail->billing_name || !$user->detail->billing_email || ! $user->detail->billing_phone) {
+                return $this->sendError('Please complete your billing information first', [], 400);
+            }
 
             if ($validator->fails()) {
                 return $this->sendError('Validation Error.', $validator->errors(), 422);
@@ -120,8 +127,11 @@ class CheckoutController extends Controller
 
             $order = Order::with(['orderItems', 'invoice'])->find($order->id);
 
+            Cart::where('user_id', $user->id)->delete();
+
             return $this->sendResponse($order, 'Order has been created successfully');
         } catch (\Throwable $th) {
+            dd($th->getMessage());
             return $this->sendError('Internal Server Error', [], 500);
         }
     }

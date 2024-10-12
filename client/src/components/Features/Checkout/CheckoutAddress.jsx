@@ -1,14 +1,21 @@
-import React from "react";
+import React, { useState } from "react";
 import CheckoutWrapper from "./CheckoutWrapper";
 import BillingForm from "./BillingForm";
 import ShippingSelector from "./ShippingSelector";
 import ShippingMethodSelector from "./ShippingMethodSelector";
+import useUserDetailForm from "hooks/forms/useUserDetailForm";
+import useCheckoutStore from "hooks/stores/useCheckoutStore";
 
-export default function CheckoutAddress() {
+export default function CheckoutAddress({ user, userAddresses }) {
+  const userDetailForm = useUserDetailForm(user);
+  const [loading, setLoading] = useState(false);
+  const { handleCheckout, selectedShippingMethod, selectedUserAddress } =
+    useCheckoutStore();
+
   return (
     <CheckoutWrapper>
-      <BillingForm hasAddress={true} />
-      <ShippingSelector />
+      <BillingForm userDetailForm={userDetailForm} hasAddress={true} />
+      <ShippingSelector userAddresses={userAddresses} />
       <ShippingMethodSelector />
       <div className="space-y-6">
         <p className="text-xl">Payment</p>
@@ -19,6 +26,17 @@ export default function CheckoutAddress() {
           Please click “Complete Order” to complete the payment process.
         </p>
       </div>
+      <button
+        className="btn btn-primary btn-block"
+        disabled={!selectedShippingMethod || !selectedUserAddress || loading}
+        onClick={async () => {
+          setLoading(true);
+          await handleCheckout();
+          setLoading(false);
+        }}
+      >
+        {loading ? "Processing..." : "Continue to Payment"}
+      </button>
     </CheckoutWrapper>
   );
 }

@@ -11,6 +11,7 @@ export default function FormInput({
   name,
   id,
   size,
+  disabled,
 }) {
   return (
     <FormWrapper {...{ label, id, error }}>
@@ -30,6 +31,7 @@ export default function FormInput({
             onBlur,
             name,
             id,
+            disabled,
           }}
         ></textarea>
       ) : (
@@ -49,6 +51,7 @@ export default function FormInput({
             onBlur,
             name,
             id,
+            disabled,
           }}
         />
       )}

@@ -38,7 +38,7 @@ const router = createBrowserRouter([
     element: <CheckoutSuccess />,
   },
   {
-    path: "/payment/success/:order_code",
+    path: "/payment/success",
     element: <PaymentSuccess />,
   },
   {
@@ -68,9 +68,14 @@ const router = createBrowserRouter([
       },
       { path: "addresses", element: <MyAddresses /> },
       {
+        path: "addresses/:id/edit",
+        element: <ManageAddress />,
+      },
+      {
         path: "addresses/create",
         element: <ManageAddress />,
       },
+
       {
         path: "",
         element: <MyAccount />,

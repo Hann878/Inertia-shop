@@ -30,6 +30,9 @@ class MidtransService
                 'name' => $order->user->name,
                 'email' => $order->user->email,
                 'phone' => $order->user->detail->billing_phone
+            ],
+            'callbacks' => [
+                'finish' => env('FRONTEND_URL') . '/payment/success'
             ]
         ];
 

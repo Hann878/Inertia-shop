@@ -5,6 +5,7 @@ use App\Http\Controllers\API\CartController;
 use App\Http\Controllers\API\CategoryController;
 use App\Http\Controllers\API\CheckoutController;
 use App\Http\Controllers\API\MediaController;
+use App\Http\Controllers\API\OrderController;
 use App\Http\Controllers\API\ProductController;
 use App\Http\Controllers\API\RajaongkirController;
 use App\Http\Controllers\API\UserAddressController;
@@ -49,6 +50,9 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::apiResource('user-addresses', UserAddressController::class);
 
     Route::post('/rajaongkir/cost', [RajaongkirController::class, 'calculateCost']);
+
+    Route::get('/orders', [OrderController::class, 'index']);
+    Route::get('/orders/{order_code}', [OrderController::class, 'show']);
 });
 
 Route::post('/webhook/midtrans', [WebhookController::class, 'midtrans']);

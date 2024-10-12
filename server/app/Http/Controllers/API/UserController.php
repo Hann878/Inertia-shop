@@ -34,7 +34,7 @@ class UserController extends Controller
             $password = $request->password ? bcrypt($request->password) : $user->password;
 
             $user->update([
-                'name' => $request->name,
+                'name' => $request->name ? $request->name : $user->name,
                 'password' => $password
             ]);
 
