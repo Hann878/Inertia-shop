@@ -4,8 +4,8 @@ import {
   deleteCart,
   getCart,
   updateCart,
-} from "services/cart.services";
-import { setCart } from "store/features/cartSlice";
+} from "../../services/cart.services";
+import { setCart } from "../../store/features/cartSlice";
 import useAuthStore from "./useAuthStore";
 import { toast } from "sonner";
 import { useUI } from "contexts/UIProvider";

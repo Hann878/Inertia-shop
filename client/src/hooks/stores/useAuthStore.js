@@ -3,8 +3,8 @@ import {
   performLogin,
   performLogout,
   performRegister,
-} from "services/auth.services";
-import { setLoading, setToken, setUser } from "store/features/authSlice";
+} from "../../services/auth.services";
+import { setLoading, setToken, setUser } from "../../store/features/authSlice";
 
 export default function useAuthStore() {
   const dispatch = useDispatch();

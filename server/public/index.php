@@ -1,5 +1,5 @@
 <?php
-
+///Users/albiruni/Documents/projects/companies/birunidev/BisaWebDev/FreelanceWebDevMastery/Modul Course/projek-inertia-shop/server/storage/app/public
 use Illuminate\Http\Request;
 
 define('LARAVEL_START', microtime(true));

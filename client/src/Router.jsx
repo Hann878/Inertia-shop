@@ -1,6 +1,6 @@
 import { RouterProvider, createBrowserRouter } from "react-router-dom";
 import loadable from "@loadable/component";
-import ProtectedRoute from "components/Containers/ProtectedRoute";
+import ProtectedRoute from "./components/Containers/ProtectedRoute";
 
 const Home = loadable(() => import("pages/Home"));
 const Shop = loadable(() => import("pages/Shop"));
